@@ -1,0 +1,10 @@
+aws:
+  s3:
+    bucket: my-upload-bucket
+    region: ap-south-1
+
+spring:
+  servlet:
+    multipart:
+      max-file-size: 10MB
+      max-request-size: 10MB
